@@ -1,6 +1,6 @@
 {
   "name": "eudic-reading-bridge",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "private": true,
   "scripts": {
     "check": "tsc --noEmit",
