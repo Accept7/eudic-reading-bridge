@@ -1,0 +1,21 @@
+.eudic-bridge-toolbar {
+  position: fixed;
+  display: flex;
+  flex-wrap: wrap;
+  z-index: 1000;
+  gap: 4px;
+  max-width: calc(100vw - 16px);
+  padding: 4px;
+  background: var(--background-primary);
+  color: var(--text-normal);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 9px;
+  box-shadow: var(--shadow-s);
+}
+.eudic-bridge-toolbar button {
+  min-height: 27px;
+  padding: 2px 7px;
+  font-size: var(--font-ui-smaller);
+}
+.eudic-bridge-form { display: flex; flex-wrap: wrap; gap: 6px; }
+.eudic-bridge-form input { flex: 1; min-width: 0; }

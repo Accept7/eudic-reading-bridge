@@ -1,0 +1,9 @@
+{
+  "id": "eudic-reading-bridge",
+  "name": "欧路随读",
+  "version": "1.0.2",
+  "minAppVersion": "1.11.4",
+  "description": "Look up, translate, or read selected text in the Eudic app on macOS and save words to a Eudic vocabulary list.",
+  "author": "见刊刊",
+  "isDesktopOnly": true
+}

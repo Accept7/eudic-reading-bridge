@@ -1,0 +1,15 @@
+{
+  "name": "eudic-reading-bridge",
+  "version": "1.0.2",
+  "private": true,
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "esbuild": "0.28.2",
+    "obsidian": "1.16.0",
+    "typescript": "5.9.3"
+  }
+}
