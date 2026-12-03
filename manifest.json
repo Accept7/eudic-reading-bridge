@@ -1,9 +1,9 @@
 {
   "id": "eudic-reading-bridge",
   "name": "Eudic Reading Bridge",
-  "version": "1.0.4",
+  "version": "1.1.0",
   "minAppVersion": "1.11.4",
-  "description": "Look up, translate, or read selected text in the Eudic app on macOS and save words to a Eudic vocabulary list.",
+  "description": "Highlight words from an Eudic vocabulary group or an offline exam word list and display short definitions under them.",
   "author": "见刊刊",
   "isDesktopOnly": true
 }
