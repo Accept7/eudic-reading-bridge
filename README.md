@@ -4,10 +4,10 @@ Automatically highlight words and phrases from an Eudic vocabulary group or an o
 
 ## 使用
 
-在 Obsidian「设置 → 欧陆词典-Obsidian → 词表来源」选择词表，再打开笔记的阅读模式。
+首次启用后，打开笔记的阅读模式即可使用四级离线参考词表。在「设置 → 欧陆词典-Obsidian → 词表来源」可以更换或关闭。
 
 - 四级、六级、高考、考研、托福和雅思的离线参考词表来自 ECDICT 衍生数据与中小学课程词汇整理。详见安装包中的词表许可和来源。
-- 使用个人欧路生词本时，在 Obsidian 密钥管理器添加[欧路开放 API Token](https://my.eudic.net/OpenAPI/Authorization)，然后在插件设置选择该密钥、拉取分组并选择要标注的生词本。
+- 使用个人欧路生词本时，在插件设置点「连接欧路」，登录[欧路官方授权页](https://my.eudic.net/OpenAPI/Authorization)，复制个人授权码，再粘贴回插件。连接后会自动同步默认生词本。
 
 ## 下载
 
